@@ -17,8 +17,6 @@ Users can have one dispensary.
 | Content       | Type          |
 | ------------- | ------------- |
 | Id            | int           |
-| userId        | int           |
-| dispensaryId  | int           |
 | name          | string        |
 | strain        | string        |
 | description   | string        |
@@ -26,6 +24,14 @@ Users can have one dispensary.
 | updatedAt     | date          |
 
 Strains have many dispensaries, checkins, and favoriteStrains
+
+## Stock
+| Content       | Type          |
+| ------------- | ------------- |
+| Id            | int           |
+| dispensaryId  | int           |
+| strainId      | int           |
+Each stock item has one strainId and dispensaryId
 
 ## Dispensary
 | Content       | Type          |
@@ -44,7 +50,6 @@ Dispensaries have many strains and favoriteDispensaries, and have one owner (use
 | Id            | int           |
 | userId        | int           |
 | strainId      | int           |
-| comment       | string        |
 | createdAt     | date          |
 | updatedAt     | date          |
 
