@@ -9,6 +9,7 @@
 | hashedPassword| binary string |
 | createdAt     | date          |
 | updatedAt     | date          |
+
 Users have many checkins, strains, favoriteStrains, favoriteDispensaries, and comments.
 Users can have one dispensary.
 
@@ -23,6 +24,7 @@ Users can have one dispensary.
 | description   | string        |
 | createdAt     | date          |
 | updatedAt     | date          |
+
 Strains have many dispensaries, checkins, and favoriteStrains
 
 ## Dispensary
@@ -33,6 +35,7 @@ Strains have many dispensaries, checkins, and favoriteStrains
 | name          | string        |
 | createdAt     | date          |
 | updatedAt     | date          |
+
 Dispensaries have many strains and favoriteDispensaries, and have one owner (user)
 
 ## Checkin
@@ -44,6 +47,7 @@ Dispensaries have many strains and favoriteDispensaries, and have one owner (use
 | comment       | string        |
 | createdAt     | date          |
 | updatedAt     | date          |
+
 Checkins have many users, strains, and comments. 
 
 # FavoriteStrains
@@ -52,6 +56,7 @@ Checkins have many users, strains, and comments.
 | Id            | int           |
 | userId        | int           |
 | strainId      | int           |
+
 Favorite Strains have one user and strain. 
 
 # FavoriteDispensaries
@@ -60,6 +65,7 @@ Favorite Strains have one user and strain.
 | Id            | int           |
 | userId        | int           |
 | dispensaryId  | int           |
+
 Favorite Dispensaries have one user and dispensary.
 
 # Comments 
@@ -69,4 +75,5 @@ Favorite Dispensaries have one user and dispensary.
 | userId        | int           |
 | checkinId     | int           |
 | comment       | text          |
+
 Comments have one user and checkin
