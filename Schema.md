@@ -48,7 +48,7 @@ Dispensaries have many strains and favoriteDispensaries, and have one owner (use
 | createdAt     | date          |
 | updatedAt     | date          |
 
-Checkins have many users, strains, and comments. 
+Checkins have many comments, and one user and strain.
 
 # FavoriteStrains
 | Content       | Type          |
