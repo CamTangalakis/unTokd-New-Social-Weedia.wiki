@@ -4,9 +4,9 @@
 | Content       | Type          |
 | ------------- | ------------- |
 | Id            | int           |
-| Username      | string        |
-| Email         | string        |
-| HashedPassword| binary string |
+| username      | string        |
+| email         | string        |
+| hashedPassword| binary string |
 | createdAt     | date          |
 | updatedAt     | date          |
 
