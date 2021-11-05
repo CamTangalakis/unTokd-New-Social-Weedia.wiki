@@ -41,12 +41,19 @@
 | createdAt     | date          |
 | updatedAt     | date          |
 
-# Favorites
+# FavoriteStrains
 | Content       | Type          |
 | ------------- | ------------- |
 | Id            | int           |
 | userId        | int           |
 | strainId      | int           |
+
+# FavoriteDispensaries
+| Content       | Type          |
+| ------------- | ------------- |
+| Id            | int           |
+| userId        | int           |
+| dispensaryId  | int           |
 
 # Comments 
 | Content       | Type          |
