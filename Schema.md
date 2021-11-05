@@ -41,3 +41,9 @@
 | createdAt     | date          |
 | updatedAt     | date          |
 
+# Favorites
+| Content       | Type          |
+| ------------- | ------------- |
+| Id            | int           |
+| userId        | int           |
+| strainId      | int           |
