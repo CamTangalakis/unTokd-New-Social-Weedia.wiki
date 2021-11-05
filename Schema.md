@@ -31,6 +31,7 @@ Strains have many dispensaries, checkins, and favoriteStrains
 | Id            | int           |
 | dispensaryId  | int           |
 | strainId      | int           |
+
 Each stock item has one strainId and dispensaryId
 
 ## Dispensary
