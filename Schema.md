@@ -22,7 +22,7 @@
 | createdAt     | date          |
 | updatedAt     | date          |
 
-## Store
+## Dispensary
 | Content       | Type          |
 | ------------- | ------------- |
 | Id            | int           |
