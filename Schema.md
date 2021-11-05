@@ -47,3 +47,11 @@
 | Id            | int           |
 | userId        | int           |
 | strainId      | int           |
+
+# Comments 
+| Content       | Type          |
+| ------------- | ------------- |
+| Id            | int           |
+| userId        | int           |
+| checkinId     | int           |
+| comment       | text          |
