@@ -1,27 +1,43 @@
 # Untokd
 
 ## Users
-* id
-* username
-* email
-* hashedPassword
+| Content       | Type          |
+| ------------- | ------------- |
+| Id            | int           |
+| Username      | string        |
+| Email         | string        |
+| HashedPassword| binary string |
+| createdAt     | date          |
+| updatedAt     | date          |
 
 ## Strains
-* id
-* userId
-* storeId
-* name
-* strain
-* description
+| Content       | Type          |
+| ------------- | ------------- |
+| Id            | int           |
+| userId        | int           |
+| storeId       | int           |
+| name          | string        |
+| strain        | string        |
+| description   | string        |
+| createdAt     | date          |
+| updatedAt     | date          |
 
 ## Store
-* id
-* ownerId
-* name
+| Content       | Type          |
+| ------------- | ------------- |
+| Id            | int           |
+| ownerId       | int           |
+| name          | string        |
+| createdAt     | date          |
+| updatedAt     | date          |
 
 ## Checkin
-* id
-* userId
-* strainId
-* comment
+| Content       | Type          |
+| ------------- | ------------- |
+| Id            | int           |
+| userId        | int           |
+| strainId      | int           |
+| comment       | string        |
+| createdAt     | date          |
+| updatedAt     | date          |
 
