@@ -1,7 +1,7 @@
-## Checkins (Full CRUD)
+# Checkins (Full CRUD)
 * Users can check in when they smoke, including the store where it was purchased. 
 
-## Comments (Full CRUD)
+# Comments (Full CRUD)
 * Users can comment on theirs and others' checkins
 * Users can post, edit, and delete their comments
 
