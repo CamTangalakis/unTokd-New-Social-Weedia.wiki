@@ -5,3 +5,7 @@ This clone of unTappd takes the idea of discovering new beers into a social cann
 # [DataBase Schema](https://github.com/CamTangalakis/Authenticate-Me/wiki/Schema)
 
 Database layout 
+
+# [MVP Features](https://github.com/CamTangalakis/unTokd-New-Social-Weedia/wiki/MVP-Features)
+
+A list of the features of the site.
