@@ -10,11 +10,6 @@
 * Includes parent strains (if applicable)
 * Includes descriptions of the strain, and notable characteristics
 
-# Dispensaries
-* Each dispensary shows its products, each with links to description pages
-* Users can navigate to stores to search which products they have
-* Users can favorite dispensaries 
-
 # Feed
 * Checkins are displayed in your feed
 * Favorited strains and dispensaries are prioritized first
