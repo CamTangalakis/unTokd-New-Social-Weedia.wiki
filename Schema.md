@@ -25,15 +25,6 @@ Users can have one dispensary.
 
 Strains have many dispensaries, checkins, and favoriteStrains
 
-## Stock
-| Content       | Type          |
-| ------------- | ------------- |
-| Id            | int           |
-| dispensaryId  | int           |
-| strainId      | int           |
-
-Each stock item has one strainId and dispensaryId
-
 ## Dispensary
 | Content       | Type          |
 | ------------- | ------------- |
